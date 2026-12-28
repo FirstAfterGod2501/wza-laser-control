@@ -1,0 +1,9 @@
+# Ядро WZA работает на чистой стандартной библиотеке Python (>=3.9).
+# Зависимости ниже нужны только для пайплайна PySLM (Задача II).
+numpy>=1.21
+scipy
+matplotlib
+networkx
+shapely>=2.0
+trimesh>=4.0
+PythonSLM>=0.6      # импорт: import pyslm  (на PyPI пакет называется PythonSLM)

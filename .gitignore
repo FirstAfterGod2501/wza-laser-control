@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Данные и документы НЕ публикуются (только код)
+*.wza
+*.docx
+*.stl
+*.png
+*.csv
+*.json
+info.txt
+examples/
+docs/
+README.md
